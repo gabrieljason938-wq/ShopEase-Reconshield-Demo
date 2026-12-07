@@ -1,0 +1,5 @@
+# ShopEase — Medium severity educational fixture
+
+Run `npm start`, then open http://localhost:3000. No dependencies or database needed. Render web service: Node runtime, build `npm install`, start `npm start`. Use only an authorized disposable demo. The cart is browser-only, with no checkout, login, personal data, or real transactions. The app intentionally omits X-Frame-Options and CSP frame-ancestors; other headers are set. Missing framing protection is a configuration finding, not proof of exploitable clickjacking. Hosting providers can change headers. Other scanner findings may appear.
+
+Set the environment variable RECONSHIELD_TOKEN to the fresh token issued for this target; the previous demonstration token is the default. Verification endpoints: `/.well-known/reconshield-verification.txt` and `/.well-known/<token>`. Check the exact path required by ReconShield. Do not use this fixture as a production store. Remove it after the demonstration, or add CSP frame-ancestors 'none' and X-Frame-Options DENY and reassess.
